@@ -1,8 +1,8 @@
-Student Data Analysis using Pandas and Matplotlib
+Student Data Analysis using Pandas and Matplotlib 
 
 ## Project Overview
 
-This project analyzes a dataset of 100 students using Python. It demonstrates how to clean, explore, analyze, and visualize data using Pandas, NumPy, Matplotlib, and Seaborn.
+This project analyzes a dataset of 100 students using Python. It demonstrates how to clean, explore, analyze, and visualize data using Pandas, NumPy, Matplotlib, and Seaborn. This is a practice data. I learn a lot of things with this data.. it help to understand the data and who to work with data.
 
 ## Dataset
 
