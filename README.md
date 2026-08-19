@@ -58,7 +58,7 @@ The dataset contains information about 100 students, including:
 ## Project Files
 
 * `student_data.xlsx` – Dataset
-* `student_data_analysis.ipynb` – Google Colab notebook
+* `Practice_student_data_analysis.ipynb` – Google Colab notebook
 
 ## Learning Outcomes
 
